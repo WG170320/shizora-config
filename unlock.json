@@ -56,5 +56,14 @@
     "Open GearUp & redeem code WARLITO"
   ],
   "gate_key": "gearup_gate",
-  "gate_skip_if_installed": false
+  "gate_skip_if_installed": false,
+  "vip_enabled": true,
+  "vip_partner": "Temu",
+  "vip_package": "com.einnovation.temu",
+  "vip_install_link": "https://temu.com/s/VBRDHmi0xBGILmD",
+  "vip_invite_link": "https://temu.com/s/VBRDHmi0xBGILmD",
+  "vip_invite_secs": 15,
+  "vip_recheck_hours": 1.0,
+  "vip_recheck_secs": 10,
+  "vip_key": "vip1"
 }
