@@ -65,5 +65,6 @@
   "vip_invite_secs": 15,
   "vip_recheck_hours": 1.0,
   "vip_recheck_secs": 10,
-  "vip_key": "vip1"
+  "vip_key": "vip1",
+  "vip_signup_secs": 15
 }
