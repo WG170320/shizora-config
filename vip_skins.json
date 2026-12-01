@@ -78,5 +78,164 @@
    "Voice",
    "Custom Name"
   ]
+ },
+ {
+  "title": "Gojo Satoru",
+  "hero": "Arlott",
+  "anime": "Gojo Satoru",
+  "card_name": "Gojo Satoru",
+  "role": "",
+  "type": "VIP",
+  "image": "https://i.etsystatic.com/43898517/r/il/105bf8/5368043203/il_1080xN.5368043203_p2z5.jpg",
+  "video": "",
+  "note": "Script by community creators",
+  "date": "",
+  "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_arlott_gojo_satoru.zip",
+  "enabled": true,
+  "series": "Jujutsu Kaisen",
+  "features": [
+   "Full Effects",
+   "Voice",
+   "Custom Name"
+  ]
+ },
+ {
+  "title": "Ryomen Sukuna",
+  "hero": "Yin",
+  "anime": "Ryomen Sukuna",
+  "card_name": "Ryomen Sukuna",
+  "role": "",
+  "type": "VIP",
+  "image": "https://raw.githubusercontent.com/missnapokita/custom-skin-ngayong-2026/main/img/yin%20sukuna.png",
+  "video": "",
+  "note": "Script by community creators",
+  "date": "",
+  "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_yin_sukuna.zip",
+  "enabled": true,
+  "series": "Jujutsu Kaisen",
+  "features": [
+   "Full Effects",
+   "Voice",
+   "Custom Name"
+  ]
+ },
+ {
+  "title": "Kakashi Hatake",
+  "hero": "Hayabusa",
+  "anime": "Kakashi Hatake",
+  "card_name": "Kakashi Hatake",
+  "role": "",
+  "type": "VIP",
+  "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Hero102111-portrait.png/revision/latest?cb=20250411101503",
+  "video": "",
+  "note": "Script by community creators",
+  "date": "",
+  "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_hayabusa_kakashi.zip",
+  "enabled": true,
+  "series": "Naruto",
+  "features": [
+   "Full Effects",
+   "Voice",
+   "Custom Name"
+  ]
+ },
+ {
+  "title": "Roronoa Zoro",
+  "hero": "Arlott",
+  "anime": "Roronoa Zoro",
+  "card_name": "Roronoa Zoro",
+  "role": "",
+  "type": "VIP",
+  "image": "https://github.com/WG170320/Resources-/raw/refs/heads/main/IMG_arlott_x_roronoa_zoro.jpg",
+  "video": "",
+  "note": "Script by community creators",
+  "date": "",
+  "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_arlott_roronoa_zoro.zip",
+  "enabled": true,
+  "series": "One Piece",
+  "features": [
+   "Full Effects",
+   "Voice",
+   "Custom Name"
+  ]
+ },
+ {
+  "title": "Levi Ackerman",
+  "hero": "Ling",
+  "anime": "Levi Ackerman",
+  "card_name": "Levi Ackerman",
+  "role": "",
+  "type": "VIP",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUyP-0KTvDtnI0QNBqjAnpJBMg1T1haZvobTxdu_bsqg&s",
+  "video": "",
+  "note": "Script by community creators",
+  "date": "",
+  "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_ling_levi.zip",
+  "enabled": true,
+  "series": "Attack on Titan",
+  "features": [
+   "Full Effects",
+   "Voice",
+   "Custom Name"
+  ]
+ },
+ {
+  "title": "Tanjiro Kamado",
+  "hero": "Aulus",
+  "anime": "Tanjiro Kamado",
+  "card_name": "Tanjiro Kamado",
+  "role": "",
+  "type": "VIP",
+  "image": "https://raw.githubusercontent.com/missnapokita/meow/main/custom%20aug%2026/aulus%20tanjiro.png",
+  "video": "",
+  "note": "Script by community creators",
+  "date": "",
+  "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_aulus_tanjiro.zip",
+  "enabled": true,
+  "series": "Demon Slayer",
+  "features": [
+   "Full Effects",
+   "Custom Name"
+  ]
+ },
+ {
+  "title": "Igris",
+  "hero": "Alpha",
+  "anime": "Igris",
+  "card_name": "Igris",
+  "role": "",
+  "type": "VIP",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPMW4AONT-DRSEtianzJuwLXdEJ3thWUybatz7LHab8yu_BUQ0UNPXwNU&s=10",
+  "video": "",
+  "note": "Script by community creators",
+  "date": "",
+  "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_alpha_igris.zip",
+  "enabled": true,
+  "series": "Solo Leveling",
+  "features": [
+   "Full Effects",
+   "Voice",
+   "Custom Name"
+  ]
+ },
+ {
+  "title": "Ichigo Kurosaki",
+  "hero": "Alucard",
+  "anime": "Ichigo Kurosaki",
+  "card_name": "Ichigo Kurosaki",
+  "role": "",
+  "type": "VIP",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9qOzWqgNvBXcOIEBQBn13A2UIrYerFsk4eCY8GcKqZfUCr43w1fzEuq0&s=10",
+  "video": "",
+  "note": "Script by community creators",
+  "date": "",
+  "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_alucard_ichigo.zip",
+  "enabled": true,
+  "series": "Bleach",
+  "features": [
+   "Full Effects",
+   "Voice",
+   "Custom Name"
+  ]
  }
 ]
