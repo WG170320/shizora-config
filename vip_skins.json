@@ -9,9 +9,15 @@
   "image": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_bane_escanor.jpg",
   "video": "",
   "note": "Script by missnapokita",
-  "date": "VIP",
+  "date": "",
   "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_bane_escanor.zip",
-  "enabled": true
+  "enabled": true,
+  "series": "The Seven Deadly Sins",
+  "features": [
+   "Full Effects",
+   "Voice",
+   "Custom Name"
+  ]
  },
  {
   "title": "Jotaro Kujo",
@@ -23,9 +29,15 @@
   "image": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_badang_jotaro.jpg",
   "video": "",
   "note": "Script by missnapokita",
-  "date": "VIP",
+  "date": "",
   "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_badang_jotaro.zip",
-  "enabled": true
+  "enabled": true,
+  "series": "JoJo's Bizarre Adventure",
+  "features": [
+   "Full Effects",
+   "Voice",
+   "Custom Name"
+  ]
  },
  {
   "title": "Denji",
@@ -37,9 +49,15 @@
   "image": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_argus_denji.jpg",
   "video": "",
   "note": "Script by missnapokita",
-  "date": "VIP",
+  "date": "",
   "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_argus_denji.zip",
-  "enabled": true
+  "enabled": true,
+  "series": "Chainsaw Man",
+  "features": [
+   "Full Effects",
+   "Voice",
+   "Custom Name"
+  ]
  },
  {
   "title": "Yuta Okkotsu",
@@ -51,8 +69,14 @@
   "image": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_suyou_yuta.jpg",
   "video": "",
   "note": "Script by missnapokita",
-  "date": "VIP",
+  "date": "",
   "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_suyou_yuta.zip",
-  "enabled": true
+  "enabled": true,
+  "series": "Jujutsu Kaisen",
+  "features": [
+   "Full Effects",
+   "Voice",
+   "Custom Name"
+  ]
  }
 ]
