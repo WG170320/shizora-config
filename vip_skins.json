@@ -1,1 +1,58 @@
-[]
+[
+ {
+  "title": "Escanor",
+  "hero": "Bane",
+  "anime": "Escanor",
+  "card_name": "Escanor",
+  "role": "",
+  "type": "VIP",
+  "image": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_bane_escanor.jpg",
+  "video": "",
+  "note": "Script by missnapokita",
+  "date": "VIP",
+  "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_bane_escanor.zip",
+  "enabled": true
+ },
+ {
+  "title": "Jotaro Kujo",
+  "hero": "Badang",
+  "anime": "Jotaro Kujo",
+  "card_name": "Jotaro Kujo",
+  "role": "",
+  "type": "VIP",
+  "image": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_badang_jotaro.jpg",
+  "video": "",
+  "note": "Script by missnapokita",
+  "date": "VIP",
+  "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_badang_jotaro.zip",
+  "enabled": true
+ },
+ {
+  "title": "Denji",
+  "hero": "Argus",
+  "anime": "Denji",
+  "card_name": "Denji",
+  "role": "",
+  "type": "VIP",
+  "image": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_argus_denji.jpg",
+  "video": "",
+  "note": "Script by missnapokita",
+  "date": "VIP",
+  "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_argus_denji.zip",
+  "enabled": true
+ },
+ {
+  "title": "Yuta Okkotsu",
+  "hero": "Suyou",
+  "anime": "Yuta Okkotsu",
+  "card_name": "Yuta Okkotsu",
+  "role": "",
+  "type": "VIP",
+  "image": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_suyou_yuta.jpg",
+  "video": "",
+  "note": "Script by missnapokita",
+  "date": "VIP",
+  "script": "https://github.com/WG170320/Resources-/releases/download/vip-2026-12/vip_suyou_yuta.zip",
+  "enabled": true
+ }
+]
